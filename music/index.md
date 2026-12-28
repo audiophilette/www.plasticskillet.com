@@ -2,17 +2,21 @@
 layout: default
 title: Internet Home of Sensurround Q. Catgirl
 ---
-> ### cat music.txt
-> Sensurround's Music
+> ### $ cat music.txt
+> Sensurround's Music (Links go to YouTube Music)
+>
+> ### $ cat platform-links.txt
+>
+> - [\[Youtube Music\]](https://music.youtube.com/@audiophilette) [\[Spotify\]](https://open.spotify.com/artist/6Q9myZ2rghV1fDeYp7n1XJ) [\[Apple Music\]](https://music.apple.com/us/artist/sensurround/1790944245) [\[Tidal\]](https://tidal.com/artist/sensurround/53358233)
 >
 > **$ cd ~/albums**
-> 
+>
 > - [Metal Bible](https://aethrmusik.com/release/metal-bible) Bible Stories set to my favorite genres of metal music.
-> - [This Machine Educates Libtards](https://aethrmusik.com/release/this-machine-educated-libtards) Conservative folk music!
-> - [Computer Blues](https://music.youtube.com/playlist?list=OLAK5uy_lzfdFn52c1rP8FXjuKwTUgq93NPchK7Hg)
-> - [Legacy System Blues](https://music.youtube.com/playlist?list=OLAK5uy_m5WoCQ3grVcbrq2FlDYFjTPibEsqMjquw)
-> - [Domestic Dissonance](https://music.youtube.com/playlist?list=OLAK5uy_n8UQ56G5st0usQ6syCtymnYee90gezZdY)
-> - [Fake Country](https://music.youtube.com/playlist?list=OLAK5uy_mpCnQ5JLejLbmQ3OkDK3q4UeQR2ewONcw)
+> - [This Machine Educates Libtards](https://music.youtube.com/playlist?list=OLAK5uy_kdSn0GzebegFDYt_l3jw8veEPE0XOxhek&si=4xdglNYWwG5LolCI) Conservative Folk/Protest Songs
+> - [Computer Blues](https://distrokid.com/hyperfollow/sensurround/computer-blues)
+> - [Legacy System Blues](https://distrokid.com/hyperfollow/sensurround/legacy-system-blues)
+> - [Domestic Dissonance](https://distrokid.com/hyperfollow/sensurround/domestic-dissonance)
+> - [Fake Country](https://distrokid.com/hyperfollow/sensurround/fake-country-2)
 >
 > **$ cd ~/singles**
 >
@@ -25,11 +29,16 @@ title: Internet Home of Sensurround Q. Catgirl
 > - [Flintstones Chewables](https://aethrmusik.com/release/flintstones-chewables)
 > - [Roll For Love](https://aethrmusik.com/release/roll-for-love)
 > - [Grass Step](https://aethrmusik.com/release/grass-step)
-> - [Anima Monastica Electronica](https://aethrmusik.com/release/anima-monastica-electronica) 
-> - [The Abortion Party (2026)](https://aethrmusik.com/release/the-abortion-party) 2026 remake
-> - [3D Printer Rag](https://music.youtube.com/watch?v=a845J_Hwpho) Anyone with a 3D printer understands. \[NEW!\]
-> - [You Abandoned Me](https://music.youtube.com/watch?v=j_5z034xGP4) About my abusive relationship with my muse.
-> - [I Wish I Could See (The Emperor's New Clothes)](https://music.youtube.com/watch?v=K5ZdDDV3F2o&list=OLAK5uy_mXsFev7oo1d0pCc5nvo9OgCMB69Gz41bM)
+> - [Anima Monastica Electronica](https://aethrmusik.com/release/anima-monastica-electronica)
+> - [Den of Thieves](https://aethrmusik.com/release/den-of-theves) Exclusive on Aethrmusik (for a while) \[NEW!\]
+> - [Space Freighter Christmas](https://youtu.be/K5NSa8mKK2A) \[NEW!\]
+> - [The Abortion Party](https://youtu.be/7XHgg6iGVBY) \[NEW!\]
+> - [Guru Meditation](https://youtu.be/Kb7WBc48BAQ) \[NEW!\]
+> - [Goodbye Old Friend](https://youtu.be/tZCrRAn6fhs)
+> - [Change Freeze](https://youtu.be/KD0PvjnDDII)
+> - [3D Printer Rag](https://youtu.be/a845J_Hwpho) Anyone with a 3D printer understands.
+> - [You Abandoned Me](https://youtu.be/j_5z034xGP4) About my abusive relationship with my muse.
+> - [I Wish I Could See (The Emperor's New Clothes)](https://distrokid.com/hyperfollow/sensurround/i-wish-i-could-see-the-emperors-new-clothes)
 > 
 > **$ cd ~/unreleased-crap** 
 >
