@@ -6,7 +6,9 @@ title: Internet Home of Sensurround Q. Catgirl
 > Sensurround's Music
 >
 > **$ cd ~/albums**
->
+> 
+> - [Metal Bible](https://aethrmusik.com/release/metal-bible) Bible Stories set to my favorite genres of metal music.
+> - [This Machine Educates Libtards](https://aethrmusik.com/release/this-machine-educated-libtards) Conservative folk music!
 > - [Computer Blues](https://music.youtube.com/playlist?list=OLAK5uy_lzfdFn52c1rP8FXjuKwTUgq93NPchK7Hg)
 > - [Legacy System Blues](https://music.youtube.com/playlist?list=OLAK5uy_m5WoCQ3grVcbrq2FlDYFjTPibEsqMjquw)
 > - [Domestic Dissonance](https://music.youtube.com/playlist?list=OLAK5uy_n8UQ56G5st0usQ6syCtymnYee90gezZdY)
@@ -14,6 +16,17 @@ title: Internet Home of Sensurround Q. Catgirl
 >
 > **$ cd ~/singles**
 >
+> - [ESP32 Blues](https://aethrmusik.com/release/esp32-blues)
+> - [The Man From Novi](https://aethrmusik.com/release/the-man-from-novi)
+> - [I Hate Rush](https://aethrmusik.com/release/i-hate-rush)
+> - [That Nice Young Man (From Amazon)](https://aethrmusik.com/release/that-nice-young-man-from-amazon)
+> - [Khomus Dubsteppe](https://aethrmusik.com/release/khomus-dubsteppe)
+> - [Why Are All These Pineapples Upside Down?](https://aethrmusik.com/release/why-are-all-these-pineapples-upside-down)
+> - [Flintstones Chewables](https://aethrmusik.com/release/flintstones-chewables)
+> - [Roll For Love](https://aethrmusik.com/release/roll-for-love)
+> - [Grass Step](https://aethrmusik.com/release/grass-step)
+> - [Anima Monastica Electronica](https://aethrmusik.com/release/anima-monastica-electronica) 
+> - [The Abortion Party (2026)](https://aethrmusik.com/release/the-abortion-party) 2026 remake
 > - [3D Printer Rag](https://music.youtube.com/watch?v=a845J_Hwpho) Anyone with a 3D printer understands. \[NEW!\]
 > - [You Abandoned Me](https://music.youtube.com/watch?v=j_5z034xGP4) About my abusive relationship with my muse.
 > - [I Wish I Could See (The Emperor's New Clothes)](https://music.youtube.com/watch?v=K5ZdDDV3F2o&list=OLAK5uy_mXsFev7oo1d0pCc5nvo9OgCMB69Gz41bM)
