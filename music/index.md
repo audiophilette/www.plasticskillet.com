@@ -11,6 +11,7 @@ title: Internet Home of Sensurround Q. Catgirl
 >
 > **$ cd ~/albums**
 >
+> - [Slopcannon](https://aethrmusik.com/release/slopcannon) \[NEW!\]
 > - [Metal Bible](https://aethrmusik.com/release/metal-bible) Bible Stories set to my favorite genres of metal music.
 > - [This Machine Educates Libtards](https://music.youtube.com/playlist?list=OLAK5uy_kdSn0GzebegFDYt_l3jw8veEPE0XOxhek&si=4xdglNYWwG5LolCI) Conservative Folk/Protest Songs
 > - [Computer Blues](https://distrokid.com/hyperfollow/sensurround/computer-blues)
@@ -20,20 +21,19 @@ title: Internet Home of Sensurround Q. Catgirl
 >
 > **$ cd ~/singles**
 >
-> - [ESP32 Blues](https://aethrmusik.com/release/esp32-blues)
-> - [The Man From Novi](https://aethrmusik.com/release/the-man-from-novi)
-> - [I Hate Rush](https://aethrmusik.com/release/i-hate-rush)
-> - [That Nice Young Man (From Amazon)](https://aethrmusik.com/release/that-nice-young-man-from-amazon)
-> - [Khomus Dubsteppe](https://aethrmusik.com/release/khomus-dubsteppe)
-> - [Why Are All These Pineapples Upside Down?](https://aethrmusik.com/release/why-are-all-these-pineapples-upside-down)
-> - [Flintstones Chewables](https://aethrmusik.com/release/flintstones-chewables)
+> - [One Percent Remaining](https://aethrmusik.com/release/one-percent-remaining) \[NEW!\]
+> - [World War Meme](https://aethrmusik.com/release/world-war-meme) \[NEW!\]
+> - [The Man From Novi](https://aethrmusik.com/release/the-man-from-novi) \[NEW!\]
+> - [That Nice Young Man (From Amazon)](https://aethrmusik.com/release/that-nice-young-man-from-amazon) \[NEW!\]
+> - [Khomus Dubsteppe](https://aethrmusik.com/release/khomus-dubsteppe) \[NEW!\]
+> - [Flintstones Chewables](https://aethrmusik.com/release/flintstones-chewables )
 > - [Roll For Love](https://aethrmusik.com/release/roll-for-love)
 > - [Grass Step](https://aethrmusik.com/release/grass-step)
 > - [Anima Monastica Electronica](https://aethrmusik.com/release/anima-monastica-electronica)
-> - [Den of Thieves](https://aethrmusik.com/release/den-of-theves) Exclusive on Aethrmusik (for a while) \[NEW!\]
-> - [Space Freighter Christmas](https://youtu.be/K5NSa8mKK2A) \[NEW!\]
-> - [The Abortion Party](https://youtu.be/7XHgg6iGVBY) \[NEW!\]
-> - [Guru Meditation](https://youtu.be/Kb7WBc48BAQ) \[NEW!\]
+> - [Den of Thieves](https://aethrmusik.com/release/den-of-theves) 
+> - [Space Freighter Christmas](https://youtu.be/K5NSa8mKK2A) 
+> - [The Abortion Party](https://youtu.be/7XHgg6iGVBY) 
+> - [Guru Meditation](https://youtu.be/Kb7WBc48BAQ)
 > - [Goodbye Old Friend](https://youtu.be/tZCrRAn6fhs)
 > - [Change Freeze](https://youtu.be/KD0PvjnDDII)
 > - [3D Printer Rag](https://youtu.be/a845J_Hwpho) Anyone with a 3D printer understands.
