@@ -20,7 +20,7 @@ The origin doesn't have to be hosted by Cloudflare. In this example, some of the
 
 If a record is set to DNS only (the gray cloud), HTTP traffic goes directly to the origin rather than through Cloudflare, and the rules won't apply.
 
-![Image showing proxied dns](images/cloudflare-dns-proxy.png)
+[Image showing proxied dns](images/cloudflare-dns-proxy.png)
 
 ## Option 1: Block traffic from California outright
 
