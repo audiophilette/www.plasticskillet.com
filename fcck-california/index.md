@@ -147,7 +147,7 @@ IP geolocation isn't always accurate, and a VPN provider's advertised server loc
 Rather than adding debugging headers to every response on the site, I use an obscure, dedicated path:
 
 ```text
-/geo_debug_catgirl989
+/geo_debug_catgirl_meow_meow
 ```
 
 This path doesn't need to exist on your web server.
