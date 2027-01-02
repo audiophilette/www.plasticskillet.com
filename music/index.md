@@ -20,6 +20,7 @@ title: Internet Home of Sensurround Q. Catgirl
 >
 > **$ cd ~/singles**
 >
+> - [Let The Damn Thing Play](https://aethrmusik.com/release/let-the-damn-thing-play)
 > - [ESP32 Blues](https://aethrmusik.com/release/esp32-blues)
 > - [The Man From Novi](https://aethrmusik.com/release/the-man-from-novi)
 > - [I Hate Rush](https://aethrmusik.com/release/i-hate-rush)
