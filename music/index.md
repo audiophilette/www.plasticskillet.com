@@ -11,6 +11,7 @@ title: Internet Home of Sensurround Q. Catgirl
 >
 > **$ cd ~/albums**
 >
+> - [Slopcannon](https://aethrmusik.com/release/slopcannon) \[NEW!\]
 > - [Metal Bible](https://aethrmusik.com/release/metal-bible) Bible Stories set to my favorite genres of metal music.
 > - [This Machine Educates Libtards](https://music.youtube.com/playlist?list=OLAK5uy_kdSn0GzebegFDYt_l3jw8veEPE0XOxhek&si=4xdglNYWwG5LolCI) Conservative Folk/Protest Songs
 > - [Computer Blues](https://distrokid.com/hyperfollow/sensurround/computer-blues)
